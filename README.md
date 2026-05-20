@@ -1,4 +1,4 @@
-# codeKtor Benchmark Service
+# Ktor Benchmark Service for testing on local host
 
 A minimal, self-contained HTTP benchmark service built with Kotlin + Ktor.
 Zero external dependencies — just run it and start hitting endpoints.
